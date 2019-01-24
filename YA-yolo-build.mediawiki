@@ -1,6 +1,6 @@
 Using darknet to create a program that builds on YOLOv3 
 
-phase 1: Get YOLO running 
+**phase 1: Get YOLO running **
 
 [] cloned the repository from darknet and followed the wiki here 
 
@@ -13,9 +13,10 @@ https://github.com/pjreddie/darknet/wiki/YOLO:-Real-Time-Object-Detection]
 [] found solution through @AlexyAB
 ----- ./darknet detector test cfg/combine9k.data cfg/yolo9000.cfg yolo9000.weights data/dog.jpg
 ------ this command prompt plus adding yolo9000.weights to my directory 
+
 [] now it works with the pre-trained yolo9000 data set 
 
-
+**Phase2: Running YOLO with video footage **
 
 
 
